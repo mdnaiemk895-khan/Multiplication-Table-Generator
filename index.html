@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table Generator</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen p-5">
+
+    <div class="max-w-3xl mx-auto bg-white p-6 rounded-xl shadow-lg">
+
+        <!-- Heading -->
+        <h1 class="text-3xl font-bold text-center text-blue-600">
+            Multiplication Table Generator
+        </h1>
+
+        <!-- Description -->
+        <p class="text-center text-gray-500 mt-3 mb-6">
+            Generate multiplication tables from 1 to 10
+        </p>
+
+        <!-- Input -->
+        <label class="block font-semibold mb-2">
+            Enter a Number
+        </label>
+
+        <input
+            type="number"
+            id="numberInput"
+            placeholder="Enter a number"
+            class="w-full border p-3 rounded-lg mb-4"
+        >
+
+        <!-- Button -->
+        <button
+            onclick="generateTable()"
+            class="w-full bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700"
+        >
+            Generate Table
+        </button>
+
+        <!-- Result Card -->
+        <div class="bg-blue-50 p-5 rounded-lg mt-6">
+
+            <h2 class="text-xl font-bold text-blue-600 mb-4">
+                Multiplication Result
+            </h2>
+
+            <div id="result" class="space-y-2">
+                <p class="text-gray-500">
+                    Your multiplication table will appear here.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
